@@ -5,7 +5,7 @@
 
 <img src="./banner.png" width="100%" style="object-fit: cover;" />
 
-* 🧑‍💻 Soy estudiante de **Ingenieria informatica** en **Duoc UC** (3er año)
+* 🧑‍💻 Soy estudiante de **Ingenieria informatica** en **Duoc UC** (4to año)
 * 🧩 Quiero seguir aprendiendo sobre **desarrollo de software**
 * 📍 Soy de **Santiago, Chile**
 
